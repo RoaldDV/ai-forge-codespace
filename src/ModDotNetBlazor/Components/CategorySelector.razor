@@ -1,0 +1,29 @@
+@using ModDotNetBlazor.Models
+@using Microsoft.FluentUI.AspNetCore.Components
+
+<FluentTabs ActiveTabId="@_activeTabId" OnTabChange="HandleTabChange">
+    @foreach (var category in Categories)
+    {
+        <FluentTab Id="@category" Label="@ToTitleCase(category)" />
+    }
+</FluentTabs>
+
+@code {
+    [Parameter] public EventCallback<string> OnCategoryChanged { get; set; }
+    
+    private string _activeTabId = "arms";
+    
+    private readonly string[] Categories = new[] 
+    { 
+        "antenna", "arms", "backgrounds", "eyes", "eyewear", "headgear", "legs" 
+    };
+
+    private async Task HandleTabChange(FluentTab tab)
+    {
+        _activeTabId = tab.Id!;
+        await OnCategoryChanged.InvokeAsync(_activeTabId);
+    }
+
+    private string ToTitleCase(string input) => 
+        char.ToUpper(input[0]) + input.Substring(1);
+}

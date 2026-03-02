@@ -1,0 +1,653 @@
+{
+  "arms": [
+    {
+      "title": "Original bot arms",
+      "default": true,
+      "icon": "original.svg",
+      "file": "dotnet-bot-arms_original.svg"
+    },
+    {
+      "title": "20th Balloons",
+      "icon": "20-balloons.svg",
+      "file": "dotnet-bot-arms_20-balloons.svg"
+    },
+    {
+      "title": "3 Balloons",
+      "icon": "3-balloons.svg",
+      "file": "dotnet-bot-arms_3-balloons.svg"
+    },
+    {
+      "title": "Cake pop",
+      "icon": "cake-pop.svg",
+      "file": "dotnet-bot-arms_cake-pop.svg"
+    },
+    {
+      "title": "Presents",
+      "icon": "presents.svg",
+      "file": "dotnet-bot-arms_presents.svg"
+    },
+    {
+      "title": "Claw hands",
+      "icon": "claw.svg",
+      "file": "dotnet-bot-arms_claw.svg"
+    },
+    {
+      "title": "Clown arms",
+      "icon": "clown.svg",
+      "file": "dotnet-bot-arms_clown.svg"
+    },
+    {
+      "title": "Construction arms",
+      "icon": "construction.svg",
+      "file": "dotnet-bot-arms_construction.svg"
+    },
+    {
+      "title": "Cowboy arms",
+      "icon": "cowboy.svg",
+      "file": "dotnet-bot-arms_cowboy.svg"
+    },
+    {
+      "title": "Doctor arms",
+      "icon": "doctor.svg",
+      "file": "dotnet-bot-arms_doctor.svg"
+    },
+    {
+      "title": "Knight arms",
+      "icon": "dungeons.svg",
+      "file": "dotnet-bot-arms_dungeons.svg"
+    },
+    {
+      "title": "Gravity trap hands",
+      "icon": "grav-trap.svg",
+      "file": "dotnet-bot-arms_grav-trap.svg"
+    },
+    {
+      "title": "Skateboard",
+      "icon": "skateboard.svg",
+      "file": "dotnet-bot-arms_skateboard.svg"
+    },
+    {
+      "title": "Skiing",
+      "icon": "skiing.svg",
+      "file": "dotnet-bot-arms_skiing.svg"
+    },
+    {
+      "title": "Snorkel camera",
+      "icon": "snorkel-camera.svg",
+      "file": "dotnet-bot-arms_snorkel-camera.svg"
+    },
+    {
+      "title": "Snowboard arms",
+      "icon": "snowboard.svg",
+      "file": "dotnet-bot-arms_snowboard.svg"
+    },
+    {
+      "title": "Space arms",
+      "icon": "space.svg",
+      "file": "dotnet-bot-arms_space.svg"
+    },
+    {
+      "title": "Wizard arms",
+      "icon": "wizard.svg",
+      "file": "dotnet-bot-arms_wizard.svg"
+    }
+  ],
+  "legs": [
+    {
+      "title": "Original legs",
+      "default": true,
+      "icon": "original.svg",
+      "file": "dotnet-bot-legs_original.svg"
+    },
+    {
+      "title": "Hightops",
+      "icon": "hightops.svg",
+      "file": "dotnet-bot-legs_hightops.svg"
+    },
+    {
+      "title": "Allstars",
+      "icon": "allstars.svg",
+      "file": "dotnet-bot-legs_allstars.svg"
+    },
+    {
+      "title": "Boots",
+      "icon": "boots.svg",
+      "file": "dotnet-bot-legs_boots.svg"
+    },
+    {
+      "title": "Swim fins",
+      "icon": "swim-fins.svg",
+      "file": "dotnet-bot-legs_swim_fins.svg"
+    },
+    {
+      "title": "Clown legs",
+      "icon": "clown.svg",
+      "file": "dotnet-bot-legs_clown.svg"
+    },
+    {
+      "title": "Construction legs",
+      "icon": "construction.svg",
+      "file": "dotnet-bot-legs_construction.svg"
+    },
+    {
+      "title": "Cowboy boots",
+      "icon": "cowboy-boots.svg",
+      "file": "dotnet-bot-legs_cowboy-boots.svg"
+    },
+    {
+      "title": "Doctor booties",
+      "icon": "doctor-booties.svg",
+      "file": "dotnet-bot-legs_doctor-booties.svg"
+    },
+    {
+      "title": "Knight legs",
+      "icon": "dungeon.svg",
+      "file": "dotnet-bot-legs_dungeon.svg"
+    },
+    {
+      "title": "Legs on skateboard",
+      "icon": "skateboard.svg",
+      "file": "dotnet-bot-legs_skateboard.svg"
+    },
+    {
+      "title": "Legs on skis",
+      "icon": "skis.svg",
+      "file": "dotnet-bot-legs_skiis.svg"
+    },
+    {
+      "title": "Legs on snowboard",
+      "icon": "snowboard.svg",
+      "file": "dotnet-bot-legs_snowboard.svg"
+    },
+    {
+      "title": "Space legs",
+      "icon": "space.svg",
+      "file": "dotnet-bot-legs_space.svg"
+    },
+    {
+      "title": "Steam roller legs",
+      "icon": "steam-roller.svg",
+      "file": "dotnet-bot-legs_steam-roller.svg"
+    }
+  ],
+  "gallery": [
+    {
+      "image": "anniversary-1.png",
+      "alt": "dotnet bot with all stars and 20 glasses"
+    },
+    {
+      "image": "anniversary-2.png",
+      "alt": "dotnet bot wearing a party hat, high tops, and gradient glasses holding a 20 balloon"
+    },
+    {
+      "image": "anniversary-3.png",
+      "alt": "dotnet bot wearing boots and garland glasses holding three balloons"
+    },
+    {
+      "image": "dotnet-bot.png",
+      "alt": "Skateboarding dotnet bot with wizard hat"
+    },
+    {
+      "image": "dotnet-bot-1.png",
+      "alt": "cowboy dotnet bot on the moon"
+    },
+    {
+      "image": "dotnet-bot-2.png",
+      "alt": "Beach skiing dotnet bot with spear"
+    },
+    {
+      "image": "dotnet-bot-3.png",
+      "alt": "Clown dotnet bot with beret on a snow mountain"
+    },
+    {
+      "image": "as2.png",
+      "alt": ""
+    },
+    {
+      "image": "as1.png",
+      "alt": ""
+    },
+    {
+      "image": "as3.png",
+      "alt": ""
+    },
+    {
+      "image": "as4.png",
+      "alt": ""
+    },
+    {
+      "image": "as5.png",
+      "alt": ""
+    },
+    {
+      "image": "dotnet-bot 7.png",
+      "alt": ""
+    },
+    {
+      "image": "dotNET-bot_kamckinn_v2.png",
+      "alt": ""
+    },
+    {
+      "image": "my-dotnet-bot-mod-1-copy.png",
+      "alt": ""
+    },
+    {
+      "image": "my-dotnet-bot-mod-1.png",
+      "alt": ""
+    },
+    {
+      "image": "my-dotnet-bot-mod-2.png",
+      "alt": ""
+    },
+    {
+      "image": "my-dotnet-bot-mod-3.png",
+      "alt": ""
+    },
+    {
+      "image": "my-dotnet-bot-mod-beth1.png",
+      "alt": ""
+    },
+    {
+      "image": "my-dotnet-bot-mod-beth2.png",
+      "alt": ""
+    },
+    {
+      "image": "my-dotnet-bot-mod.png",
+      "alt": ""
+    }
+  ],
+  "eyewear": [
+    {
+      "title": "20 glasses",
+      "icon": "20-glasses.svg",
+      "file": "dotnet-bot-eyewear_20-glasses.svg"
+    },
+    {
+      "title": "Garland glasses",
+      "icon": "garland-glasses.svg",
+      "file": "dotnet-bot-eyewear_garland-glasses.svg"
+    },
+    {
+      "title": "Gradient glasses",
+      "icon": "gradient-glasses.svg",
+      "file": "dotnet-bot-eyewear_gradient-glasses.svg"
+    },
+    {
+      "title": "Tortoise shell glasses",
+      "icon": "tortoise-shell-glasses.svg",
+      "file": "dotnet-bot-eyewear_tortoiseshell-glasses.svg"
+    },
+    {
+      "title": "Red cat framed glasses",
+      "icon": "cateye-glasses.svg",
+      "file": "dotnet-bot-eyewear_cateye.svg"
+    },
+    {
+      "title": "Safety goggles",
+      "icon": "construction-safety-glasses.svg",
+      "file": "dotnet-bot-eyewear_construction-safety-glasses.svg"
+    },
+    {
+      "title": "Futuristic goggles",
+      "icon": "future-glasses.svg",
+      "file": "dotnet-bot-eyewear_future-glasses.svg"
+    },
+    {
+      "title": "Fake mustache and glasses",
+      "icon": "mustache-glasses.svg",
+      "file": "dotnet-bot-eyewear_mustache-glasses.svg"
+    },
+    {
+      "title": "Black pinch glasses",
+      "icon": "pinch-glasses.svg",
+      "file": "dotnet-bot-eyewear_pinch-glasses.svg"
+    },
+    {
+      "title": "Rainbow frame glasses",
+      "icon": "rainbow-glasses.svg",
+      "file": "dotnet-bot-eyewear_rainbow-glasses.svg"
+    },
+    {
+      "title": "Round spectacles",
+      "icon": "round-glasses.svg",
+      "file": "dotnet-bot-eyewear_round.svg"
+    },
+    {
+      "title": "Red snowboard googles",
+      "icon": "ski-goggles-red.svg",
+      "file": "dotnet-bot-eyewear_ski-googles-red.svg"
+    },
+    {
+      "title": "Gradient ski goggles",
+      "icon": "green-ski-goggles.svg",
+      "file": "dotnet-bot-eyewear_ski-goggles.svg"
+    },
+    {
+      "title": "White and green snorkel mask 2",
+      "icon": "snorkel-mask-green.svg",
+      "file": "dotnet-bot-eyewear_snorkel-mask-green.svg"
+    },
+    {
+      "title": "Yellow snorkel mask",
+      "icon": "snorkel-mask-yellow.svg",
+      "file": "dotnet-bot-eyewear_snorkel-mask-yellow.svg"
+    },
+    {
+      "title": "Spiral glasses",
+      "icon": "spiral-goggles.svg",
+      "file": "dotnet-bot-eyewear_spiral-glasses.svg"
+    }
+  ],
+  "antenna": [
+    {
+      "title": "Original antenna",
+      "icon": "original-antenna.svg",
+      "file": "dotnet-bot-antenna_original.svg",
+      "default": true
+    },
+    {
+      "title": "Bubble Wand",
+      "icon": "bubble-antenna.svg",
+      "file": "dotnet-bot-antenna_bubble-wand.svg"
+    },
+    {
+      "title": "Go Pro",
+      "icon": "gopro-antenna.svg",
+      "file": "dotnet-bot-antenna_go-pro.svg"
+    },
+    {
+      "title": "Loud Speaker",
+      "icon": "loud-speaker-antenna.svg",
+      "file": "dotnet-bot-antenna_loud-speaker.svg"
+    },
+    {
+      "title": "Propeller",
+      "icon": "prop-antenna.svg",
+      "file": "dotnet-bot-antenna_propeller.svg"
+    },
+    {
+      "title": "Satellite dish",
+      "icon": "satellite-antenna.svg",
+      "file": "dotnet-bot-antenna_satellite-dish.svg"
+    },
+    {
+      "title": "spotlight",
+      "icon": "light-antenna.svg",
+      "file": "dotnet-bot-antenna_spotlight.svg"
+    }
+  ],
+  "headgear": [
+    {
+      "title": "Headband",
+      "icon": "headband.svg",
+      "file": "dotnet-bot-headgear_headband.svg",
+      "hideAntenna": false
+    },
+    {
+      "title": "Bowler hat",
+      "icon": "bowler-hat.svg",
+      "file": "dotnet-bot-headgear_bowler-hat.svg",
+      "hideAntenna": true
+    },
+    {
+      "title": "Party hat",
+      "icon": "party-hat.svg",
+      "file": "dotnet-bot-headgear_party-hat.svg",
+      "hideAntenna": true
+    },
+    {
+      "title": "Alien headband",
+      "icon": "alien-headband.svg",
+      "file": "dotnet-bot-headgear_alien-headband.svg",
+      "hideAntenna": false
+    },
+    {
+      "title": "Black beret",
+      "icon": "beret-black.svg",
+      "file": "dotnet-bot-headgear_beret-black.svg",
+      "hideAntenna": true
+    },
+    {
+      "title": "Raspberry beret",
+      "icon": "beret-raspberry.svg",
+      "file": "dotnet-bot-headgear_beret-raspberry.svg",
+      "hideAntenna": true
+    },
+    {
+      "title": "Blue bike helmet",
+      "icon": "bike-helmet-blue.svg",
+      "file": "dotnet-bot-headgear_bike-helmet-blue.svg",
+      "hideAntenna": true
+    },
+    {
+      "title": "Red bike helmet",
+      "icon": "bike-helmet-red.svg",
+      "file": "dotnet-bot-headgear_bike-helmet-red.svg",
+      "hideAntenna": true
+    },
+    {
+      "title": "Clown hat",
+      "icon": "clown-hat.svg",
+      "file": "dotnet-bot-headgear_clown-hat.svg",
+      "hideAntenna": true
+    },
+    {
+      "title": "Construction hardhat",
+      "icon": "construction-hat.svg",
+      "file": "dotnet-bot-headgear_construction-hat.svg",
+      "hideAntenna": true
+    },
+    {
+      "title": "Cowboy hat",
+      "icon": "cowboy-hat.svg",
+      "file": "dotnet-bot-headgear_cowboy-hat.svg",
+      "hideAntenna": true
+    },
+    {
+      "title": "Golden crown",
+      "icon": "crown.svg",
+      "file": "dotnet-bot-headgear_crown.svg",
+      "hideAntenna": false
+    },
+    {
+      "title": "Doctor hat and mask",
+      "icon": "doctor-hat.svg",
+      "file": "dotnet-bot-headgear_doctor-hat.svg",
+      "hideAntenna": true
+    },
+    {
+      "title": "Knights helmet with horns",
+      "icon": "dungeons-helmet.svg",
+      "file": "dotnet-bot-headgear_dungeons-helmet.svg",
+      "hideAntenna": true
+    },
+    {
+      "title": "Green mohawk",
+      "icon": "mohawk-green.svg",
+      "file": "dotnet-bot-headgear_mohawk-green.svg",
+      "hideAntenna": true
+    },
+    {
+      "title": "Yellow mohawk",
+      "icon": "mohawk-yellow.svg",
+      "file": "dotnet-bot-headgear_mohawk-yellow.svg",
+      "hideAntenna": true
+    },
+    {
+      "title": "Skateboard helmet",
+      "icon": "skateboard-helmet.svg",
+      "file": "dotnet-bot-headgear_skateboard-helmet.svg",
+      "hideAntenna": true
+    },
+    {
+      "title": "Winter ski cap",
+      "icon": "ski-hat.svg",
+      "file": "dotnet-bot-headgear_ski-hat.svg",
+      "hideAntenna": true
+    },
+    {
+      "title": "Space helmet",
+      "icon": "space-helmet.svg",
+      "file": "dotnet-bot-headgear_space-helmet.svg",
+      "hideAntenna": true
+    },
+    {
+      "title": "Blue swim cap",
+      "icon": "swimcap-blue.svg",
+      "file": "dotnet-bot-headgear_swim-cap-blue.svg",
+      "hideAntenna": false
+    },
+    {
+      "title": "Green swim cap",
+      "icon": "swimcap-green.svg",
+      "file": "dotnet-bot-headgear_swim-cap-green.svg",
+      "hideAntenna": false
+    },
+    {
+      "title": "Red swim cap",
+      "icon": "swimcap-red.svg",
+      "file": "dotnet-bot-headgear_swim-cap-red.svg",
+      "hideAntenna": false
+    },
+    {
+      "title": "Yellow swim cap",
+      "icon": "swimcap-yellow.svg",
+      "file": "dotnet-bot-headgear_swim-cap-yellow.svg",
+      "hideAntenna": false
+    },
+    {
+      "title": "Black Wizard hat",
+      "icon": "wizard-hat-black.svg",
+      "file": "dotnet-bot-headgear_wizard-hat-black.svg",
+      "hideAntenna": true
+    },
+    {
+      "title": "Red wizard hat",
+      "icon": "wizard-hat-red.svg",
+      "file": "dotnet-bot-headgear_wizard-hat-red.svg",
+      "hideAntenna": true
+    },
+    {
+      "title": "Turquoise wizard hat",
+      "icon": "wizard-hat-turquoise.svg",
+      "file": "dotnet-bot-headgear_wizard-hat-turquoise.svg",
+      "hideAntenna": true
+    }
+  ],
+  "backgrounds": [
+    {
+      "title": "Balloons background",
+      "icon": "dotnet-bot-backgrounds_balloons.svg",
+      "file": "dotnet-bot-backgrounds_balloons.svg"
+    },
+    {
+      "title": "Confetti background",
+      "icon": "dotnet-bot-backgrounds_confetti.svg",
+      "file": "dotnet-bot-backgrounds_confetti.svg"
+    },
+    {
+      "title": "Garland background",
+      "icon": "dotnet-bot-backgrounds_garland.svg",
+      "file": "dotnet-bot-backgrounds_garland.svg"
+    },
+    {
+      "title": "Stage background",
+      "icon": "dotnet-bot-backgrounds_stage.svg",
+      "file": "dotnet-bot-backgrounds_stage.svg"
+    },
+    {
+      "title": "Outer space moon background",
+      "icon": "dotnet-bot-backgrounds_space.svg",
+      "file": "dotnet-bot-backgrounds_space.svg",
+      "default": false
+    },
+    {
+      "title": "Clown stage background",
+      "icon": "dotnet-bot-backgrounds_clown.svg",
+      "file": "dotnet-bot-backgrounds_clown.svg"
+    },
+    {
+      "title": "Construction site background",
+      "icon": "dotnet-bot-backgrounds_construction.svg",
+      "file": "dotnet-bot-backgrounds_construction.svg"
+    },
+    {
+      "title": "Cowboy desert background",
+      "icon": "dotnet-bot-backgrounds_cowboy.svg",
+      "file": "dotnet-bot-backgrounds_cowboy.svg"
+    },
+    {
+      "title": "Doctors office background",
+      "icon": "dotnet-bot-backgrounds_doctor.svg",
+      "file": "dotnet-bot-backgrounds_doctor.svg"
+    },
+    {
+      "title": "Dungeons background",
+      "icon": "dotnet-bot-backgrounds_dungeons.svg",
+      "file": "dotnet-bot-backgrounds_dungeons.svg"
+    },
+    {
+      "title": "Skate park background",
+      "icon": "dotnet-bot-backgrounds_skateboard.svg",
+      "file": "dotnet-bot-backgrounds_skateboard.svg"
+    },
+    {
+      "title": "Ski hill background",
+      "icon": "dotnet-bot-backgrounds_skier.svg",
+      "file": "dotnet-bot-backgrounds_skier.svg"
+    },
+    {
+      "title": "Beach background",
+      "icon": "dotnet-bot-backgrounds_snorkeler.svg",
+      "file": "dotnet-bot-backgrounds_snorkeler.svg"
+    },
+    {
+      "title": "Snowboarder hill background",
+      "icon": "dotnet-bot-backgrounds_snowboarder.svg",
+      "file": "dotnet-bot-backgrounds_snowboarder.svg"
+    }
+  ],
+  "eyes": [
+    {
+      "title": "Original eyes",
+      "default": true,
+      "icon": "original-eyes.svg",
+      "file": "dotnet-bot-eyes_original.svg"
+    },
+    {
+      "title": "Closed",
+      "icon": "closed-eyes.svg",
+      "file": "dotnet-bot-eyes_closed-eyes.svg"
+    },
+    {
+      "title": "Heart eyes",
+      "icon": "heart-eyes.svg",
+      "file": "dotnet-bot-eyes_hearts.svg"
+    },
+    {
+      "title": "inquisitive eyes",
+      "icon": "inquisitive-eyes.svg",
+      "file": "dotnet-bot-eyes_inquisitive.svg"
+    },
+    {
+      "title": "Shiny eyes",
+      "icon": "Sparkle-eyes.svg",
+      "file": "dotnet-bot-eyes_shiny-eyes.svg"
+    },
+    {
+      "title": "Smiling eyes",
+      "icon": "smiling-eyes.svg",
+      "file": "dotnet-bot-eyes_smile.svg"
+    },
+    {
+      "title": "Star eyes",
+      "icon": "Star-eyes.svg",
+      "file": "dotnet-bot-eyes_stars.svg"
+    },
+    {
+      "title": "Wink eye",
+      "icon": "winking-eyes.svg",
+      "file": "dotnet-bot-eyes_wink.svg"
+    }
+  ]
+}

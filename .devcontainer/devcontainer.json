@@ -16,13 +16,14 @@
       }
     },
     "vscode": {
-      "extensions": [ 
+      "extensions": [
         "vscode-icons-team.vscode-icons",
         "ms-dotnettools.vscode-dotnet-runtime",
-        "ms-dotnettools.csharp",           
+        "ms-dotnettools.csharp",
         "ms-dotnettools.csdevkit",
         "GitHub.copilot-chat",
-        "GitHub.vscode-pull-request-github"
+        "GitHub.vscode-pull-request-github",
+        "Cegeka.forge"
       ],
       "settings": { 
         "workbench.startupEditor": "agentSessionsWelcomePage", 

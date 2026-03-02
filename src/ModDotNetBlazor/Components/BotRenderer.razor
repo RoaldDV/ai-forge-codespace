@@ -1,0 +1,141 @@
+@using ModDotNetBlazor.Services
+@using ModDotNetBlazor.Models
+@using System.Text.RegularExpressions
+@inject BotStateService BotState
+@inject HttpClient Http
+@implements IDisposable
+
+<div class="bot-renderer shadow-lg rounded-3 p-4 bg-white text-center">
+    <svg id="bot-svg" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" class="w-100 h-auto" style="max-height: 500px;">
+        @if (!string.IsNullOrEmpty(_svgContent))
+        {
+            @((MarkupString)_svgContent)
+        }
+    </svg>
+</div>
+
+@code {
+    private string _svgContent = "";
+    private BotData? _botData;
+
+    protected override async Task OnInitializedAsync()
+    {
+        BotState.PropertyChanged += HandlePropertyChanged;
+        _botData = await Http.GetFromJsonAsync<BotData>("data/parts.json");
+        await RenderBot();
+    }
+
+    private async void HandlePropertyChanged(object? sender, System.ComponentModel.PropertyChangedEventArgs e)
+    {
+        if (e.PropertyName == nameof(BotState.SelectedParts))
+        {
+            await InvokeAsync(async () =>
+            {
+                await RenderBot();
+                StateHasChanged();
+            });
+        }
+    }
+
+    private async Task RenderBot()
+    {
+        if (_botData == null) return;
+
+        var layers = new List<string>();
+        
+        // Order matters for SVG layering (Background first, then body/parts)
+        var categories = new[] { "backgrounds", "legs", "arms", "body", "eyes", "eyewear", "headgear", "antenna" };
+
+        foreach (var category in categories)
+        {
+            string? fileName = null;
+            
+            if (category == "body")
+            {
+                fileName = "dotnet-bot-body.svg";
+            }
+            else
+            {
+                var selectedPartId = BotState.GetSelectedPart(category);
+                var partList = GetPartList(category);
+                
+                if (string.IsNullOrEmpty(selectedPartId))
+                {
+                    // Fallback to default
+                    var defaultPart = partList?.FirstOrDefault(p => p.Default == true);
+                    fileName = defaultPart?.File;
+                }
+                else
+                {
+                    var part = partList?.FirstOrDefault(p => p.File == selectedPartId);
+                    fileName = part?.File;
+                }
+            }
+
+            if (!string.IsNullOrEmpty(fileName))
+            {
+                var svg = await LoadAndProcessSvg(category, fileName);
+                if (!string.IsNullOrEmpty(svg))
+                {
+                    layers.Add(svg);
+                }
+            }
+        }
+
+        _svgContent = string.Join("\n", layers);
+    }
+
+    private List<BotPart>? GetPartList(string category) => category switch
+    {
+        "antenna" => _botData?.Antenna,
+        "arms" => _botData?.Arms,
+        "backgrounds" => _botData?.Backgrounds,
+        "eyes" => _botData?.Eyes,
+        "eyewear" => _botData?.Eyewear,
+        "headgear" => _botData?.Headgear,
+        "legs" => _botData?.Legs,
+        _ => null
+    };
+
+    private async Task<string> LoadAndProcessSvg(string category, string fileName)
+    {
+        try
+        {
+            var path = category == "body" ? $"objects/body/{fileName}" : $"objects/{category}/{fileName}";
+            var svg = await Http.GetStringAsync(path);
+            
+            // Remove SVG tag and keep content, or wrap content
+            // Simple approach: Extract content between <svg> and </svg>
+            var match = Regex.Match(svg, @"<svg[^>]*>(.*)</svg>", RegexOptions.Singleline | RegexOptions.IgnoreCase);
+            if (match.Success)
+            {
+                var content = match.Groups[1].Value;
+                // Uniqueify IDs to avoid collisions between layers
+                return UniquifyIds(content, category);
+            }
+            return "";
+        }
+        catch
+        {
+            return "";
+        }
+    }
+
+    private string UniquifyIds(string svg, string prefix)
+    {
+        // Replace id="something" with id="prefix-something"
+        // And url(#something) with url(#prefix-something)
+        var idPattern = "id=\"([^\"]+)\"";
+        var urlPattern = "url\\(#([^\\)]+)\\)";
+        
+        var result = Regex.Replace(svg, idPattern, $"id=\"{prefix}-$1\"");
+        result = Regex.Replace(result, urlPattern, $"url(#{prefix}-$1)");
+        
+        return result;
+    }
+
+    public void Dispose()
+    {
+        BotState.PropertyChanged -= HandlePropertyChanged;
+    }
+}
